@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-base-100: #FFF8F0;
+  --color-base-200: #FFE4E1;
+  --color-base-300: #FFB7C5;
+  --color-base-content: #2D1B2E;
+  --color-primary: #FFB7C5;
+  --color-primary-content: #2D1B2E;
+  --color-secondary: #87CEEB;
+  --color-secondary-content: #2D1B2E;
+  --color-accent: #FFB7C5;
+  --color-accent-content: #2D1B2E;
+  --color-neutral: #2D1B2E;
+  --color-neutral-content: #FFF8F0;
+  --color-info: #87CEEB;
+  --color-info-content: #2D1B2E;
+  --color-success: #90EE90;
+  --color-success-content: #2D1B2E;
+  --color-warning: #FFD700;
+  --color-warning-content: #2D1B2E;
+  --color-error: #FF6B6B;
+  --color-error-content: #FFF8F0;
+  --radius-selector: 1rem;
+  --radius-field: 0.75rem;
+  --radius-box: 1.5rem;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 10px rgba(255, 183, 197, 0.5));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 25px rgba(255, 183, 197, 0.8)) drop-shadow(0 0 50px rgba(135, 206, 235, 0.5));
+    transform: scale(1.05);
+  }
+}
+
+@keyframes float-up {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-100px) scale(1.5);
+  }
+}
+
+@keyframes flash-gold {
+  0%, 100% {
+    background-color: transparent;
+  }
+  50% {
+    background-color: rgba(255, 215, 0, 0.3);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-float-up {
+  animation: float-up 2s ease-out forwards;
+}
+
+.animate-flash-gold {
+  animation: flash-gold 0.5s ease-in-out;
+}
+
+.shiny-sprite {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF8F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFB7C5;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FFA0B0;
+}
